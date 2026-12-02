@@ -58,11 +58,16 @@ The data covers **200 appointments, 10 doctors, 3 specializations (Pediatrics, D
 - Slicers for Specialization, Month, and Doctor ID
 - KPI cards, trend charts, rankings, and written insights on every page
 
-## 🛠️ Tools & Skills
-- **SQL:** data cleaning, querying, and analysis
-- **Power BI:** interactive dashboard development
-- **DAX:** KPI calculations and measures
-- **Data Analysis:** business insights and recommendations
+
+## 🛠️ Skills Demonstrated
+- **SQL:** Data querying, filtering, aggregation, and business analysis
+- **Power BI:** Interactive dashboard development, report design, and data visualization
+- **DAX:** KPI calculations, percentage measures, and business metrics
+- **Data Modeling:** Relationships between hospital data tables
+- **Data Visualization:** KPI cards, charts, slicers, and interactive reports
+- **Business Intelligence:** Identifying operational inefficiencies and revenue opportunities
+- **Analytical Thinking:** Translating data into actionable business insights
+
 
 
 ## 🎯 Project Outcome
