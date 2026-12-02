@@ -22,8 +22,6 @@ The data covers **200 appointments, 10 doctors, 3 specializations (Pediatrics, D
 ## 📊 Dashboard Preview
 
 ### 1️⃣ Hospital Management Analytics
-![Hospital Management Analytics](3-Dashboard Screenshots/1 Hospital mangment Analytics.png)
-
 **Key Insights:**
 - 📅 Only 46 of 200 appointments (23%) were completed.
 - ⚠️ 26% no-shows and 25.5% cancellations: more than half of appointments were lost.
@@ -32,8 +30,6 @@ The data covers **200 appointments, 10 doctors, 3 specializations (Pediatrics, D
 - 💉 Chemotherapy (32) and ECG (31) were the most common treatments.
 
 ### 2️⃣ Doctor & Appointment Analytics
-![Doctor and Appointment Analytics](images/doctor-appointment-analytics.png)
-
 **Key Insights:**
 - 🏆 Dr. Sarah Taylor was the busiest doctor, handling 29 appointments.
 - 📊 Workload is uneven: appointments per doctor range from 13 to 29.
@@ -41,8 +37,6 @@ The data covers **200 appointments, 10 doctors, 3 specializations (Pediatrics, D
 - 🥇 Specialization leaders: Dermatology (Sarah Taylor), Pediatrics (Alex Davis), Oncology (Linda Wilson).
 
 ### 3️⃣ Treatment & Billing Analytics
-![Treatment and Billing Analytics](images/treatment-billing-analytics.png)
-
 **Key Insights:**
 - 💰 Total treatment billing was ~$551K, averaging ~$2.76K per treatment.
 - ⚠️ Failed (~$195K) and pending (~$185K) payments each exceed paid billing (~$175K).
