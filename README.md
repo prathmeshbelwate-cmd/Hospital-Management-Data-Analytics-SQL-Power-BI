@@ -22,7 +22,7 @@ The data covers **200 appointments, 10 doctors, 3 specializations (Pediatrics, D
 ## 📊 Dashboard Preview
 
 ### 1️⃣ Hospital Management Analytics
-![Hospital Management Analytics](images/hospital-management-overview.png)
+![Hospital Management Analytics](3-Dashboard Screenshots/1 Hospital mangment Analytics.png)
 
 **Key Insights:**
 - 📅 Only 46 of 200 appointments (23%) were completed.
